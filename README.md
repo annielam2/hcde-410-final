@@ -1,28 +1,39 @@
 # hcde-410-final
 
-Term project for HCDE 410: investigating whether shelter outcomes for dogs and cats at Austin
-Animal Center (euthanasia and length of stay) differ by the median household income of the ZIP
-code tied to each animal's intake, using City of Austin open shelter data and U.S. Census ACS
-income data.
+Term project for HCDE 410 (University of Washington): does neighborhood income relate to outcomes for dogs and cats at Austin Animal Center? The study joins City of Austin shelter intake and outcome records to U.S. Census median household income by ZIP Code Tabulation Area (ZCTA), and tests whether income is associated with euthanasia or length of stay, separately for owner-surrendered and stray/found animals.
 
-See `A4.ipynb` for the full study plan (motivation, research questions, related work, data
-exploration, and methodology).
+**Main result:** after controlling for species, pit-bull-type breed, and age, neither euthanasia nor length of stay was associated with ZCTA income in either subset (May 2025 to November 2026).
+
+The full report, code, and analysis are in `A7.ipynb`.
+
+## How to run
+
+1. Clone this repository.
+2. Create a `data/` folder at the repository root.
+3. Download the files below and save them in `data/` under the names shown.
+4. Install the Python packages: `pip install pandas numpy matplotlib statsmodels openpyxl`
+5. Open `A7.ipynb` and run all cells from top to bottom (Kernel → Restart Kernel and Run All Cells).
 
 ## Data
 
-The raw data is **not included** in this repository. I couldn't confirm that the City of
-Austin's open data terms permit redistributing the files, so they are excluded via `.gitignore`.
-To run the notebook, download these CSVs into a `data/` folder at the repo root:
+The data files are **not included** in this repository. I could not confirm that the City of
+Austin's open data terms permit redistributing the files, so `data/` is excluded with
+`.gitignore`. All sources are free to download.
 
-| File name to save as | Source |
-|---|---|
-| `data/Austin_Animal_Center_Intakes.csv` | https://data.austintexas.gov/d/pyqf-r2dc |
-| `data/Austin_Animal_Center_Outcomes.csv` | https://data.austintexas.gov/d/gsvs-ypi7 |
-| `data/Historical_Intakes.csv` (Step 6 only) | https://data.austintexas.gov/d/wter-evkm |
+| Save as | Source | How to download |
+|---|---|---|
+| `data/Austin_Animal_Center_Intakes.csv` | City of Austin Open Data: https://data.austintexas.gov/d/pyqf-r2dc | Export → CSV |
+| `data/Austin_Animal_Center_Outcomes.csv` | City of Austin Open Data: https://data.austintexas.gov/d/gsvs-ypi7 | Export → CSV |
+| `data/Historical_Intakes.csv` | City of Austin Open Data (2013 to 2025 archive): https://data.austintexas.gov/d/wter-evkm | Export → CSV (used only for the feasibility check in Step 6) |
+| `data/acs_b19013_zcta_2024.csv` | U.S. Census Bureau, ACS 5-year 2020 to 2024, table B19013, all ZCTAs: https://data.census.gov | Search "B19013", set geography to all ZCTAs in the United States, Download Table → CSV, then rename the `...B19013-Data.csv` file |
+| `data/zip_zcta_crosswalk_2025.xlsx` | HRSA GeoCare Navigator (formerly UDS Mapper): https://data.hrsa.gov/GeoCareNavigator/Resources | Download "2025 ZIP Code to ZCTA Crosswalk" (XLSX) |
 
-On each page, use Export → CSV, then rename the file to match the name above.
+The shelter files are updated regularly, so a newer download will include more recent records and may produce slightly different numbers than those reported in the notebook.
 
 ## License
 
-Code and writing in this repository are released under the MIT License (see `LICENSE`). The
-data belongs to the City of Austin and is subject to its Open Data Terms of Use.
+Code and writing in this repository are released under the MIT License (see `LICENSE`). The data belongs to its publishers: the City of Austin data is subject to the City of Austin Open Data Terms of Use, and the Census Bureau and HRSA data are U.S. government works in the public domain.
+
+## AI use
+
+AI assistance (Claude, Anthropic) was used for code, debugging, and drafting, as described in the AI Use section at the end of the notebook.
