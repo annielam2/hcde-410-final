@@ -7,6 +7,7 @@ Term project for HCDE 410 (University of Washington): does neighborhood income r
 The full report, code, and analysis are in `A7.ipynb`.
 
 ## How to run
+This notebook was developed as `A4.ipynb` (proposal, A4) and extended for the study plan (A5) before being renamed for the final report; see the repository's commit history.
 
 1. Clone this repository.
 2. Create a `data/` folder at the repository root.
