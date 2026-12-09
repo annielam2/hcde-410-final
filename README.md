@@ -12,21 +12,19 @@ The full report, code, and analysis are in `A7.ipynb`. This notebook was develop
 
 1. Clone this repository.
 2. Create a `data/` folder at the repository root.
-3. Download the files below and save them in `data/` under the names shown.
+3. Download the files below and save them in `data/` under the names shown. `Historical_Intakes.csv` is needed only for Step 6.
 4. Install the Python packages: `pip install pandas numpy matplotlib statsmodels openpyxl`
 5. Open `A7.ipynb` and run all cells from top to bottom (Kernel → Restart Kernel and Run All Cells).
 
 ## Data
 
-The data files are **not included** in this repository. I could not confirm that the City of
-Austin's open data terms permit redistributing the files, so `data/` is excluded with
-`.gitignore`. All sources are free to download.
+The data files are **not included** in this repository. I could not confirm that the City of Austin's open data terms permit redistributing the files, so `data/` is excluded with `.gitignore`. All sources are free to download.
 
 | Save as | Source | Downloaded | Terms | How to download |
 |---|---|---|---|---|
 | `data/Austin_Animal_Center_Intakes.csv` | City of Austin Open Data: https://data.austintexas.gov/d/pyqf-r2dc | Nov 7, 2026 | City of Austin Open Data Terms of Use | Export → CSV |
 | `data/Austin_Animal_Center_Outcomes.csv` | City of Austin Open Data: https://data.austintexas.gov/d/gsvs-ypi7 | Nov 7, 2026 | City of Austin Open Data Terms of Use | Export → CSV |
-| `data/Historical_Intakes.csv` | City of Austin Open Data (2013 to 2025 archive): https://data.austintexas.gov/d/wter-evkm | Nov 15, 2026 | City of Austin Open Data Terms of Use | Export → CSV (used only for the feasibility check in Step 6) |
+| `data/Historical_Intakes.csv` | City of Austin Open Data (2013 to 2025 archive): https://data.austintexas.gov/d/wter-evkm | Nov 12, 2026 | City of Austin Open Data Terms of Use | Export → CSV (used only for the feasibility check in Step 6) |
 | `data/acs_b19013_zcta_2024.csv` | U.S. Census Bureau, ACS 5-year 2020 to 2024, table B19013, all ZCTAs: https://data.census.gov | Dec 1, 2026 | Public domain (U.S. government work) | Search "B19013", set geography to all ZCTAs in the United States, Download Table → CSV, then rename the `...B19013-Data.csv` file |
 | `data/zip_zcta_crosswalk_2025.xlsx` | HRSA GeoCare Navigator (formerly UDS Mapper): https://data.hrsa.gov/GeoCareNavigator/Resources | Dec 1, 2026 | Public domain (U.S. government work) | Download "2025 ZIP Code to ZCTA Crosswalk" (XLSX) |
 
